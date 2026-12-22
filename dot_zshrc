@@ -105,9 +105,8 @@ source $ZSH/oh-my-zsh.sh
 # For a full list of active aliases, run `alias`.
 #
 # Example aliases
-alias zshconfig="editor ~/.zshrc"
+alias zshconfig="vim ~/.zshrc"
 alias ohmyzsh="mate ~/.oh-my-zsh"
-alias clr="clear"
 alias ga="git add ."
 alias gc="git commit -m"
 alias gac="git add . && git commit -m"
@@ -118,8 +117,6 @@ alias gcb="git checkout -b"
 alias glog="git log --graph"
 alias gs="git status"
 alias sail='sh $([ -f sail ] && echo sail || echo vendor/bin/sail)'
-alias warp-start='sudo systemctl start warp-svc'
-alias warp-stop='sudo systemctl stop warp-svc'
 alias cleanss="~/scripts/clean-screenshots.sh"
 
 source ~/.oh-my-zsh/custom/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
@@ -164,3 +161,6 @@ mobile-chrome-playwright() {
 }
 
 export PATH="$HOME/bin:$PATH"
+export PATH="$HOME/go/bin:$PATH"
+# Bitwarden SSH Agent
+export SSH_AUTH_SOCK="$HOME/snap/bitwarden/current/.bitwarden-ssh-agent.sock"
